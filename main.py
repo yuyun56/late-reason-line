@@ -10,7 +10,7 @@ import os
 
 ENTRY = (
     "Sorry I'm late: my houseplant staged an intervention about my "
-    "screen time, and leaving mid-speech felt like proving its point."
+    "screen time, and walking out mid-speech felt like proving its point."
 )
 
 MAX_CHARS = 200
